@@ -1,27 +1,22 @@
 # S-DOC — mises à jour Android
 
-Ce dépôt contient uniquement les fichiers publics de mise à jour de l’application S-DOC : aucun code source ni secret ne doit y être ajouté.
+## S-DOC pour Android
 
-## Fichiers attendus par l’application
+[Télécharger S-DOC 2.1.25](https://raw.githubusercontent.com/info-sts/s-doc-maj/main/SPLUS.apk)
 
-- `S-DOC.apk` : dernière version test, signée avec la même clé Android que les versions précédentes ;
-- `update.json` : manifeste lu par l’application au démarrage.
+À partir de la version 2.1.24, SDOC+ s’appelle **S-DOC**. Installez l’APK sur l’application existante en choisissant **Mettre à jour** dans Android. Conservez l’application et ses données.
 
-L’application accepte exclusivement l’URL exacte de `S-DOC.apk` indiquée dans sa configuration. Le fichier `update.json` doit conserver les propriétés suivantes :
+Pour tester la mise à jour intégrée depuis une version antérieure à la 2.1.24, [installez S-DOC 2.1.24](https://raw.githubusercontent.com/info-sts/s-doc-maj/main/S-DOC-2.1.24.apk). Ouvrez ensuite S-DOC et touchez le bandeau de mise à jour en haut de **Mes lots**. Si le bandeau est absent, ouvrez **Menu → Paramètres → Application → Rechercher une mise à jour**. La 2.1.21 nécessite cette première installation manuelle.
 
-```json
-{
-  "version": "2.0.8",
-  "versionCode": 20008,
-  "apkUrl": "https://raw.githubusercontent.com/info-sts/s-doc-maj/main/S-DOC.apk",
-  "notes": "Description courte"
-}
-```
+L’ancienne application S-DOC 2.1.20 utilise un autre identifiant Android. Elle garde ses propres lots. Si les deux applications sont installées, vérifiez la version tout en bas des paramètres.
 
-Pour publier une nouvelle version, remplacer les deux fichiers dans le même commit, augmenter `versionCode`, puis pousser sur `main`. Les téléphones proposent la mise à jour lorsque le code de version publié est supérieur à celui installé.
+## Publication
 
-## Canal SDOC+
+| Application | Identifiant Android | Manifeste | APK |
+| --- | --- | --- | --- |
+| S-DOC depuis la 2.1.21 | `sdoc.mobile.next` | `update-plus.json` | `SPLUS.apk` |
+| Ancienne version 2.1.20 | `sdoc.mobile.test` | `update.json` | `S-DOC.apk` |
 
-SDOC+ (`sdoc.mobile.next`) utilise `update-plus.json` et `SPLUS.apk`. Pour activer ce canal, installer une fois [SDOC+ 2.1.22](SDOC-plus-2.1.22.apk), puis ouvrir l’application. Elle propose la version publiée sur ce canal si son code est supérieur.
+Conserver les noms de fichiers et l’URL exacte du champ `apkUrl` pour les installations existantes. L’APK doit garder le même identifiant et le même certificat de signature. Augmenter `versionCode`, renseigner `version` et `notes` puis publier le manifeste et l’APK ensemble sur `main`.
 
-Pour une nouvelle mise à jour SDOC+, publier ensemble `SPLUS.apk` et `update-plus.json` sur `main`. L’APK doit conserver le même identifiant d’application et le même certificat de signature que la 2.1.22.
+Ce dépôt public contient uniquement les fichiers de distribution. Conserver les clés privées et les mots de passe hors de ce dépôt.
