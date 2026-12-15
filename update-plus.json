@@ -1,6 +1,6 @@
 {
-  "version": "2.1.25",
-  "versionCode": 20125,
+  "version": "2.1.26",
+  "versionCode": 20126,
   "apkUrl": "https://raw.githubusercontent.com/info-sts/s-doc-maj/main/SPLUS.apk",
-  "notes": "L’application s’appelle désormais S-DOC. Vous pouvez rechercher et installer une mise à jour depuis les paramètres."
+  "notes": "La date et l’heure d’envoi de chaque photo s’affichent dans le détail du lot et dans l’aperçu. Pour les anciennes photos, S-DOC indique l’heure d’envoi du lot quand elle est connue."
 }

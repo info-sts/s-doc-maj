@@ -2,7 +2,9 @@
 
 ## S-DOC pour Android
 
-[Télécharger S-DOC 2.1.25](https://raw.githubusercontent.com/info-sts/s-doc-maj/main/SPLUS.apk)
+[Télécharger S-DOC 2.1.26](https://raw.githubusercontent.com/info-sts/s-doc-maj/main/SPLUS.apk)
+
+La version 2.1.26 affiche la date et l’heure d’envoi sous chaque photo dans le lot et dans son aperçu. Pour les anciennes photos, la mention « Lot envoyé le » indique la date de confirmation du lot lorsqu’elle est connue.
 
 À partir de la version 2.1.24, SDOC+ s’appelle **S-DOC**. Installez l’APK sur l’application existante en choisissant **Mettre à jour** dans Android. Conservez l’application et ses données.
 
